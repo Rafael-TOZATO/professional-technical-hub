@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Rafael Tozato — Qualidade 4.0, Dados & IA',
     description:
-      'Hub profissional de Qualidade Industrial 4.0, Garantia da Qualidade, Governança 4.0, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
+      'Hub profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
     images: [
       {
         url: '/Banner_Hub.gif',
