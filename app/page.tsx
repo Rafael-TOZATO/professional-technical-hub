@@ -144,7 +144,7 @@ const cybersecurityProjects: Project[] = [
 ]
 
 const quickLinks = [
-  { label: 'Currículo executivo', href: 'https://github.com/Rafael-TOZATO/curriculo-profissional/blob/main/Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf', kind: 'primary' },
+  { label: 'Currículo executivo', href: 'https://github.com/Rafael-TOZATO/professional-technical-hub/blob/main/Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf', kind: 'primary' },
   { label: 'Tozato AI Core', href: 'https://tozato-ai-core.vercel.app/', kind: 'primary' },
   { label: 'GitHub', href: 'https://github.com/Rafael-TOZATO', kind: 'secondary' },
 ]
