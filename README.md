@@ -1,6 +1,6 @@
-<!-- Banner animado: substituir o arquivo em public/Banner-App-Professional-Thecnical-Hub.gif pela nova versão entregue. -->
+<!-- Banner animado: arquivo na raiz do repositório em Banner-App-Professional-Thecnical-Hub.gif. -->
 <p align="center">
-  <img src="public/Banner-App-Professional-Thecnical-Hub.gif" alt="Rafael Tozato — Professional Technical Hub: Qualidade, Governança 4.0, Software, Dados e IA Aplicada" width="100%">
+  <img src="Banner-App-Professional-Thecnical-Hub.gif" alt="Rafael Tozato — Professional Technical Hub: Qualidade, Governança 4.0, Software, Dados e IA Aplicada" width="100%">
 </p>
 
 <h1 align="center">Rafael Tozato | Professional Technical Hub</h1>
@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Professional_Technical_Hub-Acessar-BFDBFE?style=for-the-badge&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Acessar Professional Technical Hub"></a>
   <a href="https://github.com/Rafael-TOZATO"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-CBD5E1?style=for-the-badge&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="GitHub"></a>
-  <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Creator-BFDBFE?style=for-the-badge&logoColor=1E3A8A&labelColor=EFF6FF" alt="Agensi.io"></a>
+  <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Creator-BFDBFE?style=for-the-badge&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Agensi.io"></a>
 </p>
 
 ## Visão geral
@@ -50,10 +50,10 @@ A organização prioriza rastreabilidade, documentação técnica, demonstraçõ
 ### Inteligência comercial, automação e agentes
 
 - **Atlas Sales Intelligence** — Dashboard de indicadores comerciais com foco em receita, lucro, margem, filtros analíticos e exportação de dados, desenvolvido com React, TypeScript, Tailwind CSS e Vite.<br>
-  <a href="https://www.agensi.io/skills/atlas-sales-intelligence-dashboard-de-kpis-de-vendas"><img src="https://img.shields.io/badge/Agensi.io-Acessar-BFDBFE?style=flat-square&logoColor=1E3A8A&labelColor=EFF6FF" alt="Projeto no ecossistema Agensi.io"></a>
+  <a href="https://www.agensi.io/skills/atlas-sales-intelligence-dashboard-de-kpis-de-vendas"><img src="https://img.shields.io/badge/Agensi.io-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Projeto no ecossistema Agensi.io"></a>
 
 - **Skills e automações Agensi.io** — Desenvolvimento e organização de skills e automações para agentes e fluxos de trabalho.<br>
-  <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Acessar-BFDBFE?style=flat-square&logoColor=1E3A8A&labelColor=EFF6FF" alt="Perfil de projetos Agensi.io"></a>
+  <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Perfil de projetos Agensi.io"></a>
 
 - **Cobranças Inteligentes** — Workflow n8n que consulta faturas no Google Sheets, aplica regras de elegibilidade, prepara mensagens HTML, envia pelo Gmail e registra o processamento com controles de idempotência e homologação.<br>
   <a href="https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório Cobranças Inteligentes"></a>
@@ -112,6 +112,7 @@ A organização prioriza rastreabilidade, documentação técnica, demonstraçõ
 - **Dados:** SQL · PostgreSQL · Power BI · DAX · Neo4j · Apache Kafka · Avro · Debezium · Flink SQL
 - **IA e automação:** Ollama · OpenCode · Qwen · Gemini · MCP · RAG · ChromaDB · LlamaIndex · n8n
 - **Infraestrutura e entrega:** Vercel · GitHub · GitHub Actions · Docker · Azure · APIs REST
+
 
 <p align="center">
   <strong>Rafael Tozato</strong><br>
