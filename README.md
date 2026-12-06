@@ -1,6 +1,6 @@
-<!-- Banner animado: substituir o arquivo em public/Banner_Hub.gif pela nova versão entregue. -->
+<!-- Banner animado: substituir o arquivo em public/Banner-App-Professional-Thecnical-Hub.gif pela nova versão entregue. -->
 <p align="center">
-  <img src="public/Banner_Hub.gif" alt="Rafael Tozato — Professional Technical Hub: Qualidade, Governança 4.0, Software, Dados e IA Aplicada" width="100%">
+  <img src="public/Banner-App-Professional-Thecnical-Hub.gif" alt="Rafael Tozato — Professional Technical Hub: Qualidade, Governança 4.0, Software, Dados e IA Aplicada" width="100%">
 </p>
 
 <h1 align="center">Rafael Tozato | Professional Technical Hub</h1>
@@ -112,7 +112,6 @@ A organização prioriza rastreabilidade, documentação técnica, demonstraçõ
 - **Dados:** SQL · PostgreSQL · Power BI · DAX · Neo4j · Apache Kafka · Avro · Debezium · Flink SQL
 - **IA e automação:** Ollama · OpenCode · Qwen · Gemini · MCP · RAG · ChromaDB · LlamaIndex · n8n
 - **Infraestrutura e entrega:** Vercel · GitHub · GitHub Actions · Docker · Azure · APIs REST
-
 
 <p align="center">
   <strong>Rafael Tozato</strong><br>
