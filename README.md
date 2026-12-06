@@ -1,87 +1,185 @@
+<!-- Banner animado: substituir o arquivo em public/Banner_Hub.gif pela nova versão entregue. -->
 <p align="center">
-  <img src="public/Banner_Hub.gif" alt="Rafael Tozato — Hub Profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados e IA" width="100%">
+  <img src="public/Banner_Hub.gif" alt="Rafael Tozato — Professional Technical Hub: Qualidade, Governança 4.0, Software, Dados e IA Aplicada" width="100%">
 </p>
 
-<h1 align="center">Rafael Tozato | Hub Profissional</h1>
+<h1 align="center">Rafael Tozato | Professional Technical Hub</h1>
 
 <p align="center">
-  <strong>Garantia da Qualidade · Qualidade Industrial 4.0 · Governança 4.0 · Engenharia de Software · Dados · IA aplicada</strong>
+  <strong>Garantia da Qualidade · Governança 4.0 · Engenharia de Software · Dados · IA Aplicada</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ISO%209001-Qualidade-0EA5E9?style=flat-square&labelColor=F8FAFC" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-10B981?style=flat-square&labelColor=F8FAFC" alt="Lean Six Sigma Green Belt">
-  <img src="https://img.shields.io/badge/Governan%C3%A7a%204.0-Ind%C3%BAstria-F59E0B?style=flat-square&labelColor=F8FAFC" alt="Governança Indústria 4.0">
-  <img src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-IA%20Aplicada-8B5CF6?style=flat-square&labelColor=F8FAFC" alt="AI Agents & MCP">
-  <img src="https://img.shields.io/badge/Stack-Python%20%C2%B7%20TypeScript%20%C2%B7%20Power%20BI%20%C2%B7%20Neo4j-3B82F6?style=flat-square&labelColor=F8FAFC" alt="Python, TypeScript, Power BI e Neo4j">
+  <img src="https://img.shields.io/badge/QUALIDADE-ISO%209001%20%7C%20CAPA-0F766E?style=flat-square&labelColor=0B1220" alt="Qualidade e conformidade">
+  <img src="https://img.shields.io/badge/GOVERNAN%C3%87A-IND%C3%9ASTRIA%204.0-0EA5E9?style=flat-square&labelColor=0B1220" alt="Governança e Indústria 4.0">
+  <img src="https://img.shields.io/badge/SOFTWARE-REACT%20%7C%20NEXT.JS%20%7C%20TYPESCRIPT-2563EB?style=flat-square&labelColor=0B1220" alt="Engenharia de software">
+  <img src="https://img.shields.io/badge/DADOS-POWER%20BI%20%7C%20SQL%20%7C%20PYTHON-CA8A04?style=flat-square&labelColor=0B1220" alt="Dados e BI">
+  <img src="https://img.shields.io/badge/STREAMING-KAFKA%20%7C%20FLINK-7C3AED?style=flat-square&labelColor=0B1220" alt="Engenharia de dados e streaming">
+  <img src="https://img.shields.io/badge/IA%20APLICADA-AGENTES%20%7C%20MCP%20%7C%20OLLAMA-0891B2?style=flat-square&labelColor=0B1220" alt="IA aplicada">
+  <img src="https://img.shields.io/badge/AUTOMA%C3%87%C3%83O-N8N%20%7C%20GITHUB%20ACTIONS-475569?style=flat-square&labelColor=0B1220" alt="Automação">
 </p>
 
 <p align="center">
   <a href="https://rafael-tozato-hub.vercel.app/">
-    <img src="https://img.shields.io/badge/Acessar-Professional%20Technical%20Hub-0284C7?style=for-the-badge&labelColor=E0F2FE&logo=vercel&logoColor=0284C7" alt="Acessar hub profissional">
-  </a>
-  <a href="https://github.com/Rafael-TOZATO/professional-technical-hub/blob/main/Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20(1).pdf">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculo-Executivo%20PDF-059669?style=for-the-badge&labelColor=D1FAE5&logo=adobeacrobatreader&logoColor=059669" alt="Currículo executivo em PDF">
-  </a>
-  <br>
-  <a href="https://github.com/Rafael-TOZATO/professional-technical-hub/blob/main/Dossie%20Executivo%20de%20Governanca.pdf">
-    <img src="https://img.shields.io/badge/Dossi%C3%AA%20Executivo-Governan%C3%A7a%20PDF-D97706?style=for-the-badge&labelColor=FEF3C7&logo=adobeacrobatreader&logoColor=D97706" alt="Dossiê Executivo de Governança em PDF">
-  </a>
-  <a href="https://github.com/Rafael-TOZATO/professional-technical-hub/blob/main/Dossi%C3%AA%20T%C3%A9cnico%20Executivo.pdf">
-    <img src="https://img.shields.io/badge/Dossi%C3%AA%20T%C3%A9cnico-Executivo%20PDF-7C3AED?style=for-the-badge&labelColor=EDE9FE&logo=adobeacrobatreader&logoColor=7C3AED" alt="Dossiê Técnico Executivo em PDF">
+    <img src="https://img.shields.io/badge/ACESSAR-PROFESSIONAL%20TECHNICAL%20HUB-0284C7?style=for-the-badge&labelColor=0B1220&logo=vercel&logoColor=38BDF8" alt="Acessar Professional Technical Hub">
   </a>
 </p>
 
+---
+
 ## Visão geral
 
-Hub central de projetos, aplicações e entregas profissionais. A curadoria conecta a experiência em Controle de Qualidade e P&D à transição para Garantia da Qualidade, Qualidade 4.0, Governança 4.0, Engenharia de Software, Dados, Business Intelligence e Inteligência Artificial aplicada.
+Hub central de projetos, aplicações e entregas técnicas. Reúne iniciativas que conectam Controle de Qualidade e P&D à Garantia da Qualidade, Qualidade Industrial 4.0, Governança 4.0, Engenharia de Software, Dados, Business Intelligence e Inteligência Artificial aplicada.
 
-## Cursos e Certificados
+A organização prioriza rastreabilidade, documentação técnica, demonstrações funcionais e acesso direto aos repositórios.
 
-| Formação & Certificação | Escopo Técnico | Acesso Rápido |
-| :--- | :--- | :---: |
-| **ISO 9001 — Gestão da Qualidade** | Fundamentos de sistemas de gestão da qualidade, padronização, conformidade e melhoria contínua. | <a href="https://github.com/Rafael-TOZATO?tab=repositories" title="Acessar Repositório — ISO 9001"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Lean Six Sigma — Green Belt** | Metodologia DMAIC, redução de variabilidade, análise estatística de processos e eliminação de desperdícios. | <a href="https://github.com/Rafael-TOZATO?tab=repositories" title="Acessar Repositório — Lean Six Sigma Green Belt"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-10B981?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Governança 4.0 & Indústria 4.0** | Governança de processos industriais, rastreabilidade, qualidade preditiva e transformação digital. | <a href="https://github.com/Rafael-TOZATO/governanca-qualidade-4.0" title="Acessar Repositório — Governança da Qualidade 4.0"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **IA Aplicada, AI Agents & MCP** | Arquitetura de agentes de inteligência artificial, automação de fluxos e integração via Model Context Protocol (MCP). | <a href="https://github.com/Rafael-TOZATO/tozato-ai-core" title="Acessar Repositório — Tozato AI Core"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-8B5CF6?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Dados, BI & Engenharia de Software** | Modelagem dimensional, pipelines de dados, dashboards analíticos e desenvolvimento web/backend. | <a href="https://github.com/Rafael-TOZATO/professional-technical-hub" title="Acessar Repositório — Professional Technical Hub"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-3B82F6?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
+## Áreas de atuação técnica
 
-## Ecossistema de Projetos
+- **Qualidade e governança:** ISO 9001, gestão de processos, CAPA, auditorias, rastreabilidade, melhoria contínua e Quality Gates.
+- **Engenharia de software:** React, Next.js, TypeScript, Java, Spring, APIs REST, aplicações web e implantação em nuvem.
+- **Dados e BI:** Python, SQL, Power BI, DAX, modelagem dimensional, indicadores e dashboards analíticos.
+- **Engenharia de dados:** PostgreSQL, Debezium CDC, Apache Kafka, Avro e Flink SQL.
+- **IA aplicada:** agentes, Ollama, modelos locais, RAG, MCP, ChromaDB, LlamaIndex e automação assistida.
+- **Automação:** n8n, integrações com Google Sheets e Gmail, fluxos de processamento e controles de execução.
 
-### Governança, Qualidade & Engenharia de Software
+## Ecossistema de projetos
 
-| Projeto | Escopo Técnico | Acesso Rápido |
-| :--- | :--- | :---: |
-| **Governança da Qualidade 4.0** | Base técnico-executiva para qualidade preditiva, governança de processos e transformação industrial. Integra controles de integridade, rastreabilidade, análise estática e automação de verificações. | <a href="https://github.com/Rafael-TOZATO/governanca-qualidade-4.0" title="Acessar Repositório — Governança da Qualidade 4.0"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Tozato AI Core** | Hub integrado de engenharia de software, validações técnicas, métricas de qualidade e assistente de IA. Arquitetura híbrida com Next.js, TypeScript, implantação Edge e inferência local via Ollama. | <a href="https://github.com/Rafael-TOZATO/tozato-ai-core" title="Acessar Repositório — Tozato AI Core"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-8B5CF6?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> <a href="https://tozato-ai-core.vercel.app/" title="Acessar Aplicação — Tozato AI Core"><img src="https://img.shields.io/badge/Aplica%C3%A7%C3%A3o-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Aplicação"></a> |
-| **Design Patterns · Java & Spring** | Laboratórios de padrões GoF e aplicação de conceitos de projeto com Java, Spring Framework e Spring Boot. | <a href="https://github.com/Rafael-TOZATO/design-patterns-java-spring" title="Acessar Repositório — Design Patterns Java & Spring"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-10B981?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **ATS Resume Generator** | Aplicação web de análise de currículos e apoio à otimização de conteúdo para sistemas de triagem ATS. | <a href="https://github.com/Rafael-TOZATO/ats-resume-generator-dio" title="Acessar Repositório — ATS Resume Generator"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-3B82F6?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
+### Governança, qualidade e engenharia de software
 
-### Inteligência Comercial, Automação & Agentes
+**Governança da Qualidade 4.0**
 
-| Projeto | Escopo Técnico | Acesso Rápido |
-| :--- | :--- | :---: |
-| **Atlas Sales Intelligence** | Frente de inteligência comercial orientada a dados, organização de informações e apoio analítico à tomada de decisão no ecossistema profissional Agensi.io. | <a href="https://www.agensi.io/creators/rafael-ornelas-tozato" title="Acessar Perfil do Criador — Agensi.io"><img src="https://img.shields.io/badge/Agensi.io-F59E0B?style=flat-square&logo=sparkles&logoColor=white" alt="Agensi.io"></a> |
-| **Skills & Automações Agensi.io** | Frente de criação e organização de skills e automações para agentes e fluxos de trabalho, integrada ao perfil profissional no ecossistema Agensi.io. | <a href="https://www.agensi.io/creators/rafael-ornelas-tozato" title="Acessar Perfil Agensi.io"><img src="https://img.shields.io/badge/Agensi.io-F59E0B?style=flat-square&logo=sparkles&logoColor=white" alt="Agensi.io"></a> |
-| **Cobranças Inteligentes** | Workflow n8n que consulta faturas no Google Sheets, aplica regras de elegibilidade, prepara mensagens HTML, envia pelo Gmail e registra o processamento com controles de idempotência e homologação. | <a href="https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes" title="Acessar Repositório — Cobranças Inteligentes"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-10B981?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
+Base técnico-executiva para qualidade preditiva, governança de processos e transformação industrial. Integra controles de integridade, rastreabilidade, análise estática e automação de verificações.
 
-### Dados, Streaming & Business Intelligence
+[Repositório](https://github.com/Rafael-TOZATO/governanca-qualidade-4.0)
 
-| Projeto | Escopo Técnico | Acesso Rápido |
-| :--- | :--- | :---: |
-| **Aurora BI** | Projeto de Business Intelligence com foco em exploração analítica e comunicação visual de indicadores, integrando dashboards web e análise orientada a dados. | <a href="https://github.com/Rafael-TOZATO/aurora-bi-dio" title="Acessar Repositório — Aurora BI"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-3B82F6?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> <a href="https://aurora-bi-dio.lovable.app" title="Acessar Demo — Aurora BI"><img src="https://img.shields.io/badge/Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Demo"></a> |
-| **Pipeline de Pagamentos** | Fluxo de dados em tempo real com PostgreSQL/Neon, captura de mudanças com Debezium, tópicos Avro e processamento com Flink SQL para enriquecimento e análise de fraude, incluindo Quality Gate e controles de segurança. | <a href="https://github.com/Rafael-TOZATO/pipeline-pagamentos" title="Acessar Repositório — Pipeline de Pagamentos"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Dashboard Analítico Financeiro** | Painel executivo interativo para leitura de indicadores financeiros e apoio ao acompanhamento gerencial. | <a href="https://github.com/Rafael-TOZATO/dashboard-analitico-financeiro-dio" title="Acessar Repositório — Dashboard Analítico Financeiro"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-10B981?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Análise de Vendas & Financials** | Relatório gerencial com navegação interativa, indicadores financeiros e exploração de desempenho comercial em Power BI e DAX. | <a href="https://github.com/Rafael-TOZATO/analise-vendas-financials" title="Acessar Repositório — Análise de Vendas & Financials"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Financial Sample · Star Schema** | Modelagem dimensional com Star Schema, transformação de dados em Power Query e calendário analítico com DAX. | <a href="https://github.com/Rafael-TOZATO/financial-sample-star-schema" title="Acessar Repositório — Financial Sample Star Schema"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-3B82F6?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Recomendação com Neo4j** | Sistema de recomendação baseado em modelagem de relacionamentos em grafos e consultas Cypher. | <a href="https://github.com/Rafael-TOZATO/recomendacao-neo4j" title="Acessar Repositório — Recomendação com Neo4j"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-8B5CF6?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Geo Explorer** | Aplicação web para exploração geográfica e apresentação de informações espaciais. | <a href="https://github.com/Rafael-TOZATO/geo-explorer" title="Acessar Repositório — Geo Explorer"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
+**Tozato AI Core**
 
-### Cibersegurança e Agentes (Laboratórios Técnicos)
+Hub de engenharia de software com validações técnicas, métricas de qualidade e assistente de IA. Arquitetura híbrida com Next.js, TypeScript, implantação Edge e inferência local via Ollama.
 
-| Projeto | Escopo Técnico | Acesso Rápido |
-| :--- | :--- | :---: |
-| **DIO Agent** | Agente de inteligência artificial para apoio aos estudos, com foco em segurança de aplicações (AppSec), análise de vulnerabilidades (MITRE ATT&CK) e aprendizagem orientada por práticas defensivas. | <a href="https://github.com/Rafael-TOZATO/dio-agent" title="Acessar Repositório — DIO Agent"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-8B5CF6?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Laboratório Python · Ransomware e Keylogger** | Laboratório educacional em ambiente isolado para estudar o comportamento de ameaças, criptografia (Fernet) e captura de eventos, com ênfase em análise, detecção e medidas de mitigação defensiva. | <a href="https://github.com/Rafael-TOZATO/lab-python-ransomware-keylogger" title="Acessar Repositório — Laboratório Python Ransomware e Keylogger"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-F59E0B?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |
-| **Laboratório Medusa · Kali Linux** | Laboratório controlado de avaliação da resistência de autenticação em serviços, com validação de acesso e documentação de controles de mitigação e defesa. | <a href="https://github.com/Rafael-TOZATO/lab-medusa-kali-linux" title="Acessar Repositório — Laboratório Medusa Kali Linux"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-10B981?style=flat-square&logo=github&logoColor=white" alt="Repositório"></a> |](https://github.com/Rafael-TOZATO/lab-python-ransomware-keylogger)
-- **Laboratório Medusa · Kali Linux:** Laboratório controlado de avaliação da resistência de autenticação em serviços, com validação de acesso e documentação de controles de mitigação e defesa. [Repositório](https://github.com/Rafael-TOZATO/lab-medusa-kali-linux)
+[Repositório](https://github.com/Rafael-TOZATO/tozato-ai-core) · [Aplicação](https://tozato-ai-core.vercel.app/)
+
+**Design Patterns — Java e Spring**
+
+Laboratórios de padrões GoF e aplicação de conceitos de projeto com Java, Spring Framework e Spring Boot.
+
+[Repositório](https://github.com/Rafael-TOZATO/design-patterns)
+
+**ATS Resume Generator**
+
+Aplicação web de análise de currículos e apoio à otimização de conteúdo para sistemas de triagem ATS.
+
+[Repositório](https://github.com/Rafael-TOZATO/ats-resume-generator-dio)
+
+### Inteligência comercial, automação e agentes
+
+**Atlas Sales Intelligence**
+
+Dashboard de indicadores comerciais com foco em receita, lucro, margem, filtros analíticos e exportação de dados. Desenvolvido com React, TypeScript, Tailwind CSS e Vite.
+
+[Projeto no ecossistema Agensi.io](https://www.agensi.io/skills/atlas-sales-intelligence-dashboard-de-kpis-de-vendas)
+
+**Skills e automações Agensi.io**
+
+Desenvolvimento e organização de skills e automações para agentes e fluxos de trabalho.
+
+[Perfil de projetos](https://www.agensi.io/creators/rafael-ornelas-tozato)
+
+**Cobranças Inteligentes**
+
+Workflow n8n que consulta faturas no Google Sheets, aplica regras de elegibilidade, prepara mensagens HTML, envia pelo Gmail e registra o processamento com controles de idempotência e homologação.
+
+[Repositório](https://github.com/Rafael-TOZATO/n8n-cobrancas-inteligentes)
+
+### Dados, streaming e Business Intelligence
+
+**Aurora BI**
+
+Projeto de Business Intelligence para exploração analítica e comunicação visual de indicadores, integrando dashboards web e análise orientada a dados.
+
+[Repositório](https://github.com/Rafael-TOZATO/aurora-bi-dio) · [Demonstração](https://aurora-bi-dio.lovable.app)
+
+**Pipeline de Pagamentos**
+
+Fluxo de dados em tempo real com PostgreSQL/Neon, captura de mudanças com Debezium, tópicos Avro e processamento com Flink SQL para enriquecimento e análise de fraude, incluindo Quality Gate e controles de segurança.
+
+[Repositório](https://github.com/Rafael-TOZATO/pipeline-pagamentos)
+
+**Dashboard Analítico Financeiro**
+
+Painel executivo interativo para leitura de indicadores financeiros e apoio ao acompanhamento gerencial.
+
+[Repositório](https://github.com/Rafael-TOZATO/dashboard-analitico-financeiro-dio)
+
+**Análise de Vendas e Financials**
+
+Relatório gerencial com navegação interativa, indicadores financeiros e exploração de desempenho comercial em Power BI e DAX.
+
+[Repositório](https://github.com/Rafael-TOZATO/analise-de-vendas-financials-power-bi)
+
+**Financial Sample — Star Schema**
+
+Modelagem dimensional com Star Schema, transformação de dados em Power Query e calendário analítico com DAX.
+
+[Repositório](https://github.com/Rafael-TOZATO/projeto-financial-sample-powerbi)
+
+**Recomendação com Neo4j**
+
+Sistema de recomendação baseado em modelagem de relacionamentos em grafos e consultas Cypher.
+
+[Repositório](https://github.com/Rafael-TOZATO/recomendacao-musicas-neo4j)
+
+**Geo Explorer**
+
+Aplicação web para exploração geográfica e apresentação de informações espaciais.
+
+[Repositório](https://github.com/Rafael-TOZATO/geo-explorer)
+
+### Cibersegurança e laboratórios técnicos
+
+**DIO Agent**
+
+Agente de IA para apoio aos estudos, com foco em segurança de aplicações, análise de vulnerabilidades e aprendizagem orientada por práticas defensivas.
+
+[Repositório](https://github.com/Rafael-TOZATO/dio-agent)
+
+**Laboratório Python — Ransomware e Keylogger**
+
+Laboratório educacional em ambiente isolado para estudar comportamento de ameaças, criptografia e captura de eventos, com ênfase em análise, detecção e mitigação defensiva.
+
+[Repositório](https://github.com/Rafael-TOZATO/lab-malware-python-ransomware-keylogger-dio)
+
+**Laboratório Medusa — Kali Linux**
+
+Laboratório controlado de avaliação da resistência de autenticação em serviços, com validação de acesso e documentação de controles de mitigação e defesa.
+
+[Repositório](https://github.com/Rafael-TOZATO/lab-brute-force-medusa-kali-dio)
+
+## Formação e certificações
+
+- Microsoft Foundry Agentic Engineer.
+- Bootcamp IBM Bob — IA de Nível Empresarial.
+- Confluent Cloud — pipeline Real-Time End-to-End.
+- Fundamentos de IA Generativa — Universia/DIO.
+- RAG com ChromaDB, LlamaIndex e Python.
+- Model Context Protocol — MCP.
+- Lean Six Sigma — Green Belt e White Belt.
+- Power BI, MySQL, Microsoft Azure e dashboards corporativos.
+- Python aplicado à automação e ao desenvolvimento com IA.
+- Sustentabilidade empresarial — Católica Lisbon School of Business and Economics.
+
+## Tecnologias e ferramentas
+
+**Desenvolvimento:** React · Next.js · TypeScript · JavaScript · Java · Spring · Python · HTML · CSS
+
+**Dados:** SQL · PostgreSQL · Power BI · DAX · Neo4j · Apache Kafka · Avro · Debezium · Flink SQL
+
+**IA e automação:** Ollama · OpenCode · Qwen · Gemini · MCP · RAG · ChromaDB · LlamaIndex · n8n
+
+**Infraestrutura e entrega:** Vercel · GitHub · GitHub Actions · Docker · Azure · APIs REST
+
+---
+
+<p align="center">
+  <strong>Rafael Tozato</strong><br>
+  Garantia da Qualidade · Governança 4.0 · Engenharia de Software · Dados · IA Aplicada
+</p>
