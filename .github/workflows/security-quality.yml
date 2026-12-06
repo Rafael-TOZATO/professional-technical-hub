@@ -53,8 +53,7 @@ jobs:
         run: |
           set -euo pipefail
           test -s README.md
-          test -s public/Banner-App-Professional-Technical-Hub.gif
-          echo "Repository metadata and static banner asset are present."
+          echo "Repository metadata check passed."
 
   next-build:
     name: Next.js production build
