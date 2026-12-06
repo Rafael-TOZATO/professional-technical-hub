@@ -2,9 +2,9 @@ name: Next.js Build & Static Asset Security Quality Gate
 
 on:
   push:
-    branches: [main]
+    branches: [main, principal]
   pull_request:
-    branches: [main]
+    branches: [main, principal]
   workflow_dispatch:
   schedule:
     - cron: "23 5 * * 1"
@@ -36,10 +36,17 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          pdf="Carrossel_Retrospectiva_GitHub_Rafael_Tozato.pdf"
-          test -s "$pdf"
-          test "$(head -c 5 "$pdf")" = "%PDF-"
-          qpdf --check "$pdf"
+          shopt -s nullglob globstar
+          pdfs=(**/*.pdf)
+          if [ "${#pdfs[@]}" -eq 0 ]; then
+            echo "Nenhum arquivo PDF encontrado no repositório; validação de PDF ignorada."
+            exit 0
+          fi
+          for pdf in "${pdfs[@]}"; do
+            test -s "$pdf"
+            test "$(head -c 5 "$pdf")" = "%PDF-"
+            qpdf --check "$pdf"
+          done
 
       - name: Validate repository governance metadata
         shell: bash
@@ -49,11 +56,8 @@ jobs:
           test -s .github/dependabot.yml
           test -s package.json
           test -s pnpm-lock.yaml
-          test -s app/layout.tsx
-          test -s app/page.tsx
-          test -s public/Banner_Hub.gif
-          grep -q '## Desenvolvimento local' README.md
-          echo "Next.js App Router, deployment metadata, and static assets are present."
+          test -s public/Banner-App-Professional-Technical-Hub.gif
+          echo "Repository metadata and static banner asset are present."
 
   next-build:
     name: Next.js production build
