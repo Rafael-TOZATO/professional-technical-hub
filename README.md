@@ -106,13 +106,14 @@ A organização prioriza rastreabilidade, documentação técnica, demonstraçõ
 - Python aplicado à automação e ao desenvolvimento com IA
 - Sustentabilidade empresarial — Católica Lisbon School of Business and Economics
 
-## Tecnologias e ferramentas
+---
 
-- **Desenvolvimento:** React · Next.js · TypeScript · JavaScript · Java · Spring · Python · HTML · CSS
-- **Dados:** SQL · PostgreSQL · Power BI · DAX · Neo4j · Apache Kafka · Avro · Debezium · Flink SQL
-- **IA e automação:** Ollama · OpenCode · Qwen · Gemini · MCP · RAG · ChromaDB · LlamaIndex · n8n
-- **Infraestrutura e entrega:** Vercel · GitHub · GitHub Actions · Docker · Azure · APIs REST
-
+<p align="center">
+  <img
+    src="./banner-stacks-tecnologias-animado.gif"
+    alt="Rafael Tozato | Stacks e Tecnologias"
+    width="100%">
+</p>
 
 <p align="center">
   <strong>Rafael Tozato</strong><br>
