@@ -103,3 +103,70 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Abertura audiovisual do Hub Profissional */
+.intro-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #03090c;
+  animation: intro-splash-in .35s ease-out both;
+}
+
+.intro-splash-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #03090c;
+}
+
+.intro-splash-skip {
+  position: absolute;
+  right: clamp(18px, 4vw, 48px);
+  bottom: clamp(18px, 4vh, 36px);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid rgba(143, 167, 173, .5);
+  border-radius: 5px;
+  background: rgba(7, 17, 20, .76);
+  color: #e9f7fa;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  backdrop-filter: blur(12px);
+  transition: border-color .2s ease, color .2s ease, background .2s ease;
+}
+
+.intro-splash-skip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(7, 17, 20, .92);
+}
+
+.intro-splash-skip:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+@keyframes intro-splash-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (max-width: 600px) {
+  .intro-splash-video {
+    object-fit: contain;
+  }
+  .intro-splash-skip {
+    right: 16px;
+    bottom: 16px;
+  }
+}
