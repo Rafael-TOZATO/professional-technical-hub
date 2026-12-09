@@ -1,3 +1,4 @@
+
 "use client"
 
 import { useEffect, useState } from 'react'
@@ -28,16 +29,21 @@ export default function IntroSplash() {
     } catch {
       // A indisponibilidade do armazenamento não deve impedir o acesso ao site.
     }
+
     setVisible(false)
   }
 
   if (!visible) return null
 
   return (
-    <div className="intro-splash" role="dialog" aria-label="Apresentação do Hub Profissional">
+    <div
+      className="intro-splash"
+      role="dialog"
+      aria-label="Apresentação do Professional Technical Hub"
+    >
       <video
         className="intro-splash-video"
-        src="/intro-hub.mp4"
+        src="/banner_inicio_app.mp4"
         autoPlay
         muted
         playsInline
@@ -45,7 +51,12 @@ export default function IntroSplash() {
         onEnded={closeIntro}
         onError={closeIntro}
       />
-      <button className="intro-splash-skip" type="button" onClick={closeIntro}>
+
+      <button
+        className="intro-splash-skip"
+        type="button"
+        onClick={closeIntro}
+      >
         Pular apresentação <span aria-hidden="true">↗</span>
       </button>
     </div>
