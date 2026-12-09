@@ -1,3 +1,4 @@
+
 import { Analytics } from '@vercel/analytics/react'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
@@ -29,9 +30,6 @@ export const metadata: Metadata = {
   publisher: 'Rafael Ornelas Tozato',
   generator: 'Next.js',
   manifest: '/manifest.json',
-  icons: {
-    icon: '/banner-portfolio-retrospectiva.png',
-  },
   alternates: {
     canonical: siteUrl,
   },
@@ -49,7 +47,7 @@ export const metadata: Metadata = {
         width: 640,
         height: 360,
         type: 'image/gif',
-        alt: 'Rafael Tozato — Qualidade 4.0, Dados & IA — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
+        alt: 'Rafael Tozato — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
       },
     ],
   },
@@ -63,12 +61,14 @@ export const metadata: Metadata = {
         url: '/Banner-App-Professional-Thecnical-Hub.gif',
         width: 640,
         height: 360,
-        type: 'image/gif',
-        alt: 'Rafael Tozato — Qualidade 4.0, Dados & IA — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
+        alt: 'Rafael Tozato — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
       },
     ],
   },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+  },
 }
 
 export const viewport: Viewport = {
