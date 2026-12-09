@@ -7,15 +7,20 @@ const siteUrl = 'https://rafael-tozato-hub.vercel.app'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+
   title: {
     default: 'Rafael Tozato — Qualidade 4.0, Dados & IA',
     template: '%s | Rafael Tozato',
   },
-  applicationName: 'Rafael Tozato — Qualidade 4.0, Dados & IA',
+
+  applicationName: 'Professional Technical Hub',
+
   description:
-    'Hub profissional de Rafael Ornelas Tozato: Garantia da Qualidade, Qualidade Industrial 4.0, Governança 4.0, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
+    'Professional Technical Hub de Rafael Ornelas Tozato: Garantia da Qualidade, Qualidade Industrial 4.0, Governança 4.0, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
+
   keywords: [
     'Rafael Tozato',
+    'Professional Technical Hub',
     'Garantia da Qualidade',
     'Qualidade Industrial 4.0',
     'Governança 4.0',
@@ -25,46 +30,56 @@ export const metadata: Metadata = {
     'Inteligência Artificial aplicada',
     'Automação de processos',
   ],
+
   authors: [{ name: 'Rafael Ornelas Tozato' }],
   creator: 'Rafael Ornelas Tozato',
   publisher: 'Rafael Ornelas Tozato',
   generator: 'Next.js',
+
   manifest: '/manifest.json',
+
   alternates: {
     canonical: siteUrl,
   },
+
   openGraph: {
     type: 'website',
     locale: 'pt_BR',
     url: siteUrl,
-    siteName: 'Rafael Tozato — Qualidade 4.0, Dados & IA',
+    siteName: 'Professional Technical Hub',
     title: 'Rafael Tozato — Qualidade 4.0, Dados & IA',
+
     description:
       'Hub profissional de Qualidade Industrial 4.0, Garantia da Qualidade, Governança 4.0, Engenharia de Software, Dados, BI e IA aplicada.',
+
     images: [
       {
         url: '/Hub%20T%C3%A9cnico%20Profissional%20em%20Anima%C3%A7%C3%A3o.gif',
         width: 640,
         height: 360,
         type: 'image/gif',
-        alt: 'Rafael Tozato — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
+        alt: 'Professional Technical Hub — Rafael Tozato',
       },
     ],
   },
+
   twitter: {
     card: 'summary_large_image',
     title: 'Rafael Tozato — Qualidade 4.0, Dados & IA',
+
     description:
       'Hub profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
+
     images: [
       {
         url: '/Hub%20T%C3%A9cnico%20Profissional%20em%20Anima%C3%A7%C3%A3o.gif',
         width: 640,
         height: 360,
-        alt: 'Rafael Tozato — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
+        alt: 'Professional Technical Hub — Rafael Tozato',
       },
     ],
   },
+
   robots: {
     index: true,
     follow: true,
@@ -85,7 +100,10 @@ export default function RootLayout({
     <html lang="pt-BR">
       <body className="antialiased">
         {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+
+        {process.env.NODE_ENV === 'production' && (
+          <Analytics />
+        )}
       </body>
     </html>
   )
