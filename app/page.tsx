@@ -1,4 +1,6 @@
-type Project = {
+import IntroSplash from './intro-splash'
+
+ type Project = {
   category: string
   title: string
   description: string
@@ -181,7 +183,9 @@ function ProjectCard({ project }: { project: Project }) {
 
 export default function Page() {
   return (
-    <main className="site-shell">
+    <>
+      <IntroSplash />
+      <main className="site-shell">
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Ir para o início">
           <strong>RT</strong><span>RAFAEL TOZATO / HUB PROFISSIONAL</span>
@@ -246,6 +250,7 @@ export default function Page() {
         </nav>
         <p className="copyright">© 2026 Rafael Ornelas Tozato · Qualidade Industrial, Governança 4.0, Engenharia de Software, Dados e IA.</p>
       </footer>
-    </main>
+      </main>
+    </>
   )
 }
