@@ -1,9 +1,9 @@
-
 import { Analytics } from '@vercel/analytics/react'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 const siteUrl = 'https://rafael-tozato-hub.vercel.app'
+const shareImage = '/Banner-App-Professional-Thecnical-Hub.gif'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -43,11 +43,9 @@ export const metadata: Metadata = {
       'Hub profissional de Qualidade Industrial 4.0, Garantia da Qualidade, Governança 4.0, Engenharia de Software, Dados, BI e IA aplicada.',
     images: [
       {
-        url: '/Hub%20T%C3%A9cnico%20Profissional%20em%20Anima%C3%A7%C3%A3o.gif',
-        width: 640,
-        height: 360,
+        url: shareImage,
         type: 'image/gif',
-        alt: 'Rafael Tozato — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
+        alt: 'Professional Technical Hub — ambiente industrial 4.0 com globo digital e sistemas conectados',
       },
     ],
   },
@@ -58,10 +56,8 @@ export const metadata: Metadata = {
       'Hub profissional de Qualidade 4.0, Governança, Engenharia de Software, Dados, BI e Inteligência Artificial aplicada.',
     images: [
       {
-        url: '/Hub%20T%C3%A9cnico%20Profissional%20em%20Anima%C3%A7%C3%A3o.gif',
-        width: 640,
-        height: 360,
-        alt: 'Rafael Tozato — Qualidade 4.0, Governança, Engenharia de Software, Dados e IA aplicada',
+        url: shareImage,
+        alt: 'Professional Technical Hub — ambiente industrial 4.0 com globo digital e sistemas conectados',
       },
     ],
   },
