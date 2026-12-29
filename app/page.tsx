@@ -44,8 +44,8 @@ const projects: Project[] = [
     title: 'Agensi Skills Hub',
     description: 'Catálogo centralizado de skills, ferramentas e publicações para agentes de IA, com links individuais, organização por área de atuação e verificações de qualidade.',
     github: 'https://github.com/Rafael-TOZATO/agensi-skills-hub',
-    demo: 'https://www.agensi.io/creators/rafael-ornelas-tozato',
-    demoLabel: 'Perfil Agensi.io',
+    demo: 'https://agensi-skills-hub.vercel.app/',
+    demoLabel: 'Acessar Skills Hub',
     tags: ['Skills', 'Automações', 'Agentes', 'Agensi.io'],
   },
   {
