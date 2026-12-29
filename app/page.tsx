@@ -32,7 +32,8 @@ const projects: Project[] = [
   {
     category: 'INTELIGÊNCIA COMERCIAL · DADOS',
     title: 'Atlas Sales Intelligence',
-    description: 'Frente de inteligência comercial orientada a dados, organização de informações e apoio analítico à tomada de decisão. Apresentada como iniciativa do ecossistema profissional Agensi.io.',
+    description: 'Ambiente de inteligência comercial para exploração de vendas, rentabilidade, comparação de produtos e regiões e interpretação de KPIs. Reúne aplicação web interativa, análise local de CSV e metodologia reproduzível.',
+    github: 'https://github.com/Rafael-TOZATO/atlas-sales-intelligence-lab',
     demo: 'https://www.agensi.io/creators/rafael-ornelas-tozato',
     demoLabel: 'Perfil do criador',
     tags: ['Sales Intelligence', 'Dados', 'IA aplicada', 'Agensi.io'],
@@ -40,8 +41,9 @@ const projects: Project[] = [
   },
   {
     category: 'AUTOMAÇÃO · AGENTES & WORKFLOWS',
-    title: 'Skills & Automações Agensi.io',
-    description: 'Frente de criação e organização de skills e automações para agentes e fluxos de trabalho, integrada ao perfil profissional no ecossistema Agensi.io.',
+    title: 'Agensi Skills Hub',
+    description: 'Catálogo centralizado de skills, ferramentas e publicações para agentes de IA, com links individuais, organização por área de atuação e verificações de qualidade.',
+    github: 'https://github.com/Rafael-TOZATO/agensi-skills-hub',
     demo: 'https://www.agensi.io/creators/rafael-ornelas-tozato',
     demoLabel: 'Perfil Agensi.io',
     tags: ['Skills', 'Automações', 'Agentes', 'Agensi.io'],
@@ -120,6 +122,33 @@ const projects: Project[] = [
   },
 ]
 
+  {
+    category: 'QUALIDADE INDUSTRIAL · CAPA',
+    title: 'Industrial CAPA Intelligence',
+    description: 'Skill operacional para investigação de não conformidades industriais e gestão de ciclos CAPA, com análise de causa raiz, contenção, ações corretivas e preventivas, rastreabilidade e verificação de eficácia.',
+    github: 'https://github.com/Rafael-TOZATO/industrial-capa-intelligence',
+    tags: ['CAPA', 'Causa raiz', 'Não conformidades', 'Governança da Qualidade'],
+    featured: true,
+  },
+  {
+    category: 'QA · AUTOMAÇÃO DE TESTES',
+    title: 'Playwright QA Architect',
+    description: 'Skill para agentes de IA voltada à construção de matrizes de teste rastreáveis, automação E2E com Playwright e TypeScript, validação de contratos OpenAPI e quality gates bloqueantes.',
+    github: 'https://github.com/Rafael-TOZATO/agensi-playwright-qa-architect',
+    demo: 'https://www.agensi.io/skills/playwright-qa-architect-automa-o-e2e-e-openapi',
+    demoLabel: 'Publicação Agensi',
+    tags: ['QA', 'Playwright', 'TypeScript', 'OpenAPI'],
+    featured: true,
+  },
+  {
+    category: 'QUALIDADE INDUSTRIAL · IA',
+    title: 'Tozato Quality Intelligence',
+    description: 'Assistente técnico de consulta rastreável a procedimentos, especificações demonstrativas, ensaios e registros de não conformidade, com identificação de fontes e abstenção quando não há evidência suficiente.',
+    github: 'https://github.com/Rafael-TOZATO/tozato-quality-intelligence',
+    tags: ['Qualidade', 'P&D', 'Python', 'Rastreabilidade'],
+    featured: true,
+  },
+
 const cybersecurityProjects: Project[] = [
   {
     category: 'AGENTES DE IA · APPSEC · DIO',
@@ -149,6 +178,7 @@ const quickLinks = [
   { label: 'Currículo executivo', href: 'https://github.com/Rafael-TOZATO/professional-technical-hub/blob/main/Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf', kind: 'primary' },
   { label: 'Tozato AI Core', href: 'https://tozato-ai-core.vercel.app/', kind: 'primary' },
   { label: 'GitHub', href: 'https://github.com/Rafael-TOZATO', kind: 'secondary' },
+  { label: 'Contato', href: '#contato', kind: 'secondary' },
 ]
 
 const channels = [
@@ -205,8 +235,8 @@ export default function Page() {
         <p className="hero-copy">Rafael Ornelas Tozato. Experiência em Qualidade Industrial e P&amp;D aplicada à evolução para Garantia da Qualidade, Governança 4.0, Engenharia de Software, Dados e Inteligência Artificial.</p>
         <div className="hero-actions" aria-label="Acessos rápidos">
           {quickLinks.map((link) => (
-            <a key={link.label} className={`quick-link quick-link-${link.kind}`} href={link.href} target="_blank" rel="noreferrer">
-              {link.label}<span aria-hidden="true">↗</span>
+            <a key={link.label} className={`quick-link quick-link-${link.kind}`} href={link.href} target={link.href.startsWith("#") ? undefined : "_blank"} rel={link.href.startsWith("#") ? undefined : "noreferrer"}>
+              {link.label}<span aria-hidden="true">{link.href.startsWith("#") ? "↓" : "↗"}</span>
             </a>
           ))}
         </div>
