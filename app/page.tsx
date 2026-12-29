@@ -120,8 +120,6 @@ const projects: Project[] = [
     github: 'https://github.com/Rafael-TOZATO/geo-explorer',
     tags: ['Web', 'Geodados', 'Exploração'],
   },
-]
-
   {
     category: 'QUALIDADE INDUSTRIAL · CAPA',
     title: 'Industrial CAPA Intelligence',
@@ -148,6 +146,7 @@ const projects: Project[] = [
     tags: ['Qualidade', 'P&D', 'Python', 'Rastreabilidade'],
     featured: true,
   },
+]
 
 const cybersecurityProjects: Project[] = [
   {
