@@ -39,6 +39,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .hero-orbit span:nth-child(3) { left: 42%; bottom: 4%; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
 .quick-link { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 46px; padding: 0 16px; border: 1px solid var(--line); border-radius: 5px; font-size: 12px; transition: transform .2s var(--ease-out), background .2s ease, color .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.hero-actions .quick-link { flex: 1 1 0; min-width: 145px; }
 .quick-link:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 8px 26px rgba(66,217,238,.12); }
 .quick-link-primary { background: var(--accent); border-color: var(--accent); color: var(--paper); }
 .quick-link-primary:hover { background: #8cecf7; color: var(--paper); }
